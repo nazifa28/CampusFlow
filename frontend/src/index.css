@@ -1,0 +1,132 @@
+:root {
+  --primary: #1a1a2e;
+  --accent: #e94560;
+  --accent2: #0f3460;
+  --accent3: #533483;
+  --teal: #16c79a;
+  --gold: #f5a623;
+  --surface: #ffffff;
+  --surface2: #f8f7ff;
+  --text: #1f2430;
+  --muted: #687188;
+  --border: #e6e8f0;
+  --shadow: 0 12px 30px rgba(26, 26, 46, 0.08);
+  --radius: 14px;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #f6f7ff 0%, #fdfdff 100%);
+}
+
+h1, h2, h3, h4 {
+  font-family: "Playfair Display", serif;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1150px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: linear-gradient(120deg, var(--accent), var(--accent3));
+  color: white;
+}
+
+.btn-secondary {
+  background: var(--surface2);
+  color: var(--primary);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.input, select, textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+  font-family: inherit;
+}
+
+.hero {
+  background: linear-gradient(130deg, var(--primary), var(--accent2), var(--accent3));
+  color: white;
+  padding: 4rem 0 3rem;
+}
+
+.event-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 28px rgba(15, 52, 96, 0.22);
+}
+
+.bg-seminar { background: linear-gradient(120deg, #3e54ac, #655dbb); }
+.bg-workshop { background: linear-gradient(120deg, #00416a, #799f0c); }
+.bg-cultural { background: linear-gradient(120deg, #7f00ff, #e100ff); }
+.bg-sports { background: linear-gradient(120deg, #134e5e, #71b280); }
+.bg-tech { background: linear-gradient(120deg, #141e30, #243b55); }
+.bg-social { background: linear-gradient(120deg, #3a1c71, #d76d77); }
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(26, 26, 46, 0.95);
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: -1.4rem;
+}
+
+@media (max-width: 900px) {
+  .stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
